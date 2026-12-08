@@ -3,7 +3,6 @@
 Landing page interativa usada para apresentar ao time como o trabalho de engenharia de software está mudando com agentes de IA, o que o mercado já mostra em dados e o caminho que o nosso time está seguindo.
 
 **Página no ar:** https://icabral04.github.io/ia-first-videos/
-**Player com a sequência de vídeos:** https://icabral04.github.io/ia-first-videos/videos/
 
 > Página feita para uso interno do time. Os vídeos pertencem aos seus autores e são exibidos pelo player oficial do YouTube.
 
@@ -14,12 +13,10 @@ Landing page interativa usada para apresentar ao time como o trabalho de engenha
 ```
 .
 ├── index.html          # Landing page (página principal)
-├── videos/
-│   └── index.html      # Player que toca os trechos de vídeo em sequência
 └── README.md
 ```
 
-As duas páginas são HTML único, sem build e sem dependências: CSS e JavaScript ficam dentro de cada arquivo. As fontes (Space Grotesk e Inter) vêm do Google Fonts e os vídeos, da API de iframe do YouTube.
+A página é um HTML único, sem build e sem dependências: CSS e JavaScript ficam dentro do próprio arquivo. As fontes (Space Grotesk e Inter) vêm do Google Fonts e os vídeos, da API de iframe do YouTube.
 
 ---
 
@@ -82,7 +79,6 @@ Todo o conteúdo editável fica em listas no `<script>` de cada página.
 | Etapas e tempos da animação | `index.html` | `const STEPS = [ ... ]` e a função `frame(t)` |
 | Indicadores do piloto | `index.html` | seção `id="piloto"`: o valor fica em `data-to` (a contagem animada usa esse número) |
 | Ondas da jornada e status | `index.html` | seção `id="caminho"`: classe `wave done` (concluída) ou `wave cur` (em andamento) |
-| Sequência do player | `videos/index.html` | `const SEQ = [ ... ]` e o tempo das telas de título em `CARD_MS` |
 
 **Cores** (variáveis CSS em `:root`): azul-noite `#121826`, papel `#F7F5F0`, laranja de destaque `#EC7000`.
 
