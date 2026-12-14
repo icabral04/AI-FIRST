@@ -2,7 +2,7 @@
 
 Landing page interativa usada para apresentar ao time como o trabalho de engenharia de software está mudando com agentes de IA, o que o mercado já mostra em dados e o caminho que o nosso time está seguindo.
 
-**Página no ar:** https://icabral04.github.io/ia-first-videos/
+**Página no ar:** https://icabral04.github.io/ai-first
 
 > Página feita para uso interno do time. Os vídeos pertencem aos seus autores e são exibidos pelo player oficial do YouTube.
 
